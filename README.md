@@ -266,7 +266,7 @@ Detailed assembly instructions available in [`hardware/assembly/assembly_guide.m
 | Thaariq Firdous       | E/21/139 | Lead Developer & Algorithm Design |
 | Movindu Dissanayake   | E/21/109 | Hardware Integration |
 | Kaweesha Rathnayake   | E/21/334 | Audio Processing |
-| Oshdha Samarakoon     | E/21/345 | System Testing |
+| Oshadha Samarakoon     | E/21/345 | System Testing |
 
 ---
 
