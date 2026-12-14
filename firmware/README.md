@@ -44,8 +44,6 @@ To configure the development environment for the firmware, follow these steps:
 For detailed project insights, experimental logs, and iteration findings, refer to the `docs/insights.md` file. This document serves as the primary log for project progress and decision-making.
 
 ## Project Milestones and Future Work
-- **Current Status**: [Briefly describe the current state of the firmware]
-- **Next Steps**:
    - Implement features based on the latest hardware testing results.
    - Optimize firmware for performance and memory efficiency.
    - Investigate the integration of machine learning models for advanced sound classification.
