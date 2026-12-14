@@ -37,6 +37,9 @@ The detection logic follows these key steps:
 | **📉 Accuracy**  | **70%**                                                 |
 | **Observations** | > Accuracy dropped significantly. Background noise interfered with the detection logic, leading to increased false negatives. |
 
+Our final model achieved excellent classification accuracy across all sound types:
+
+![Model Accuracy](images/accuracy%20of%20model.jpg)
 ---
 
 ## 💡 Insights & Future Work
