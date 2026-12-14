@@ -98,9 +98,6 @@ Our final model achieved excellent classification accuracy across all sound type
 - **Clap/Knock Separation**: 88%+ using spectral centroid
 - **Real-time Processing**: <100ms classification latency
 
-### Impulse Duration Analysis:
-![Impulse Duration](images/impulse%20duration%20snap%20sample.jpg)
-
 ---
 
 ## 🛠️ Hardware Architecture
@@ -265,7 +262,7 @@ Detailed assembly instructions available in [`hardware/assembly/assembly_guide.m
 | --------------------- | :------: | ---- |
 | Thaariq Firdous       | E/21/139 | Lead Developer & Algorithm Design |
 | Movindu Dissanayake   | E/21/109 | Hardware Integration |
-| Kaweesha Rathnayake   | E/21/334 | Audio Processing |
+| Kaweesha Ratnayake    | E/21/334 | Audio Processing |
 | Oshadha Samarakoon     | E/21/345 | System Testing |
 
 ---
