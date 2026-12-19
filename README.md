@@ -36,6 +36,14 @@ SVAIS has evolved into an **interactive Simon Says game** that combines real-tim
 ![Game Hardware](images/Game%20box.jpg)
 
 ---
+## 🎬 Demo
+
+<p align="center">
+  <a href="[YOUR_DEMO_LINK](https://youtu.be/O4A08CqCwdE)">
+    <img src="images/svais_demo_thumbnail.jpg" alt="SVAIS demo video – click to play" width="600">
+  </a><br>
+  <em>Click to watch the demo: the player repeats the LED sequence with snaps, claps and knocks.</em>
+</p>
 
 ## 🔬 Technical Implementation
 
